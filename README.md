@@ -19,9 +19,19 @@ I train and fine-tune large language models across the full training lifecycle, 
 
 ## LLM Engineering
 
-I build language models from scratch, from implementing tokenizers and Transformer blocks to running pre-training, mid-training, and post-training with supervised fine-tuning and preference optimization. I like getting into the architecture: how DeepSeek compresses its KV cache with MLA, how Qwen’s dense and MoE variants differ, and why Liquid’s LFM2 mixes short convolutions with attention.
+- **Pre-training and mid-training** — Data pipelines, training loops, and checkpoints on the way to a base model.
 
-I’m currently working through [Stanford CS336: Language Modeling from Scratch](https://cs336.stanford.edu/).
+- **Post-training** — Supervised fine-tuning and preference optimization to turn a base model into an assistant.
+
+- **Architecture internals** — How DeepSeek compresses its KV cache with MLA, how Qwen’s dense and MoE variants differ, and why Liquid’s LFM2 mixes short convolutions with attention.
+
+### Recommended resources
+
+- [Stanford CS336: Language Modeling from Scratch](https://cs336.stanford.edu/) — The full training stack, from tokenizers and Transformer blocks to pre-training, scaling, and alignment.
+
+- [Build a Large Language Model (From Scratch)](https://sebastianraschka.com/llms-from-scratch/) by Sebastian Raschka — Assembling a GPT-style model step by step: attention, pre-training, and fine-tuning.
+
+- [Build a Reasoning Model (From Scratch)](https://sebastianraschka.com/reasoning-from-scratch/) by Sebastian Raschka — Inference-time scaling, reinforcement learning with verifiable rewards, and distillation, implemented in PyTorch.
 
 ## Agent Engineering
 
