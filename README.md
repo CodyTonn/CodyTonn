@@ -8,7 +8,7 @@ I train and fine-tune large language models across the full training lifecycle, 
   <a href="https://github.com/CodyTonn/CodyTonn/issues"><img src="https://github.githubassets.com/images/icons/emoji/unicode/1f4ac.png" width="24" height="24" align="middle" alt="💬" />&nbsp; <strong>Ask for me</strong></a>
 </p>
 
-## LLM Training & Fine-tuning
+## LLM Engineering
 
 - **Pre-training** — Data preparation, tokenization, and distributed training for base models.
 - **Mid-training** — Continued pre-training to adapt base models to target domains and capabilities.
