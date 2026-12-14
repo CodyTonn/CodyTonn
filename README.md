@@ -19,9 +19,9 @@ I train and fine-tune large language models across the full training lifecycle, 
 
 ## LLM Engineering
 
-I train and fine-tune language models from pre-training through mid-training and post-training. I like getting into the architecture: how DeepSeek compresses its KV cache with MLA, how Qwen’s dense and MoE variants differ, and why Liquid’s LFM2 mixes short convolutions with attention.
+I build language models from scratch, from implementing tokenizers and Transformer blocks to running pre-training, mid-training, and post-training with supervised fine-tuning and preference optimization. I like getting into the architecture: how DeepSeek compresses its KV cache with MLA, how Qwen’s dense and MoE variants differ, and why Liquid’s LFM2 mixes short convolutions with attention.
 
-I’ve worked through all of [Sebastian Raschka’s books](https://sebastianraschka.com/books/) from cover to cover.
+I’m currently working through [Stanford CS336: Language Modeling from Scratch](https://cs336.stanford.edu/).
 
 ## Agent Engineering
 
