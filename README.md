@@ -2,6 +2,15 @@
 
 I train and fine-tune large language models across the full training lifecycle, and build agents that can retrieve context, use tools, remember prior work, and coordinate across tasks.
 
+<div>
+<a href="https://ghfind.com/u/codytonn?ref=badge">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/codytonn?theme=dark&lang=zh" />
+    <img src="https://ghfind.com/api/card/mini/codytonn?theme=light&lang=zh" alt="GitHub Roast 评分卡" width="440" />
+  </picture>
+</a>
+</div>
+
 <p>
   <a href="https://huggingface.co/CodyTonn"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="26" height="24" align="middle" alt="🤗" />&nbsp; <strong>Hugging Face</strong> · @CodyTonn</a>
   &ensp;·&ensp;
@@ -29,14 +38,5 @@ I train and fine-tune large language models across the full training lifecycle, 
 
 - [MFS](https://github.com/zilliztech/mfs) — A file-like interface for searching and navigating agent context across code, docs, and data.
 - [MemSearch](https://github.com/zilliztech/memsearch) — Searchable Markdown memory for AI agents.
-
-<div>
-<a href="https://ghfind.com/u/codytonn?ref=badge">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/codytonn?theme=dark&lang=zh" />
-    <img src="https://ghfind.com/api/card/mini/codytonn?theme=light&lang=zh" alt="GitHub Roast 评分卡" width="440" />
-  </picture>
-</a>
-</div>
 
 Outside of work, I enjoy War Thunder and flying FPV drones.
