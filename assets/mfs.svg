@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="112" viewBox="0 0 440 112" role="img" aria-labelledby="title description">
+  <title id="title">MFS</title>
+  <desc id="description">Multi-source File-like Search for browsing and searching agent context across code, docs, and data.</desc>
+
+  <rect x=".5" y=".5" width="439" height="111" rx="13" fill="#f8fafc" stroke="#aebaca"/>
+
+  <g transform="translate(17 22)">
+    <rect width="68" height="68" rx="13" fill="#e0ecff"/>
+    <g fill="none" stroke="#244f91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 28V19a2 2 0 0 1 2-2h8l4 4h12a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H20a2 2 0 0 1-2-2Z" fill="#f8fafc"/>
+      <path d="M23 30v20h15M23 40h15"/>
+      <rect x="38" y="36" width="12" height="8" rx="2" fill="#f8fafc"/>
+      <rect x="38" y="46" width="12" height="8" rx="2" fill="#f8fafc"/>
+    </g>
+  </g>
+
+  <g font-family="Arial, sans-serif">
+    <text x="102" y="39" font-size="24" font-weight="bold" fill="#141d2c">MFS</text>
+    <text x="102" y="63" font-size="17" fill="#283b56">Multi-source File-like Search</text>
+    <text x="102" y="85" font-size="15" fill="#506078">Search and browse code, docs, and data</text>
+  </g>
+
+  <path d="m405 37 13-13m-10 0h10v10"
+        fill="none" stroke="#506078" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

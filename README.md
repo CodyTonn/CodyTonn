@@ -46,7 +46,9 @@ I train and fine-tune large language models across the full training lifecycle, 
 
 ## Open Source
 
-- [MFS](https://github.com/zilliztech/mfs) — A file-like interface for searching and navigating agent context across code, docs, and data.
-- [MemSearch](https://github.com/zilliztech/memsearch) — Searchable Markdown memory for AI agents.
+<p>
+  <a href="https://github.com/zilliztech/mfs"><img src="./assets/mfs.svg" width="440" alt="MFS — Multi-source File-like Search for browsing and searching agent context across code, docs, and data" /></a>
+  <a href="https://github.com/zilliztech/memsearch"><img src="./assets/memsearch.svg" width="440" alt="MemSearch — Searchable memory for AI agents, backed by Markdown and Milvus" /></a>
+</p>
 
 Outside of work, I enjoy War Thunder and flying FPV drones.
