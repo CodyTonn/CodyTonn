@@ -19,9 +19,12 @@ I train and fine-tune large language models across the full training lifecycle, 
 
 ## LLM Engineering
 
-- **Pre-training** — Data preparation, tokenization, and distributed training for base models.
-- **Mid-training** — Continued pre-training to adapt base models to target domains and capabilities.
-- **Post-training** — Supervised fine-tuning (SFT), preference optimization (DPO), and reinforcement learning (PPO and GRPO).
+- **Model architecture** — Familiar with DeepSeek-V3’s Multi-head Latent Attention (MLA) and expert routing, Qwen3’s dense and mixture-of-experts (MoE) variants, and LFM2’s hybrid of gated short convolutions and grouped-query attention (GQA). I compare these designs through their KV-cache footprint, expert communication, and prefill and decoding costs.
+- **Pre-training** — Build causal language modeling pipelines around corpus filtering and deduplication, tokenizer and data-mixture choices, sequence packing, and distributed training. Track validation loss, tokens per second, and memory use to distinguish data, optimization, and systems bottlenecks.
+- **Mid-training** — Continue training from a base checkpoint with targeted domain data mixed with general data. Compare against the base checkpoint on both domain and general evaluations to measure adaptation and regressions.
+- **Post-training** — Prepare instruction data for SFT, chosen/rejected response pairs for DPO, and reward functions for PPO or GRPO. Evaluate checkpoints on held-out tasks and check reward gains against actual task quality.
+
+I’ve studied all the books on [Sebastian Raschka’s books page](https://sebastianraschka.com/books/), including his from-scratch work on language models and model reasoning.
 
 ## Agent Engineering
 
