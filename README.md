@@ -1,21 +1,33 @@
-<div align="center">
-    <a href="https://git.io/typing-svg"><img
-            src="https://readme-typing-svg.herokuapp.com?font=Pixelify+Sans&size=35&pause=1000&color=FF79AE&vCenter=true&width=435&lines=Hello!+Nice+to+see+you;"
-            alt="Typing SVG" /></a>
-</div>
-<hr />
-<h2>📖 𝙰𝚋𝚘𝚞𝚝 𝙼𝚎</h2>
-<div>
-    <p style="font-size: 24;font-weight: 600;">A passionate software developer from China 🇨🇳</p>
-</div>
-<div align="left">
-    <p>🔭 I’m currently working on <b>production-grade LLM Agent systems &amp; distributed LLM fine-tuning</b></p>
-    <p>🌱 I’m currently learning <b>Supervised Finetuning</b> & <b>RL</b>, I'm know this <b>(GRPO / DPO / PPO)</b> &amp; <b>Deep Agent architecture</b></p>
-    <p>💬 Ask me about <b>MFS\Memsearch\RAG\LLM Finetuning</b> or anything
-        <a href="https://github.com/code2tan/code2tan/issues">here</a>
-    </p>
-    <p>⚡ Fun fact <b>Game like 《War Thunder》or Drone FPV</b></p>
-</div>
+# AI Engineer
+
+I train and fine-tune large language models across the full training lifecycle, and build agents that can retrieve context, use tools, remember prior work, and coordinate across tasks.
+
+<p>
+  <a href="https://huggingface.co/CodyTonn"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="26" height="24" align="middle" alt="🤗" />&nbsp; <strong>Hugging Face</strong> · @CodyTonn</a>
+</p>
+
+## LLM Training & Fine-tuning
+
+- **Pre-training** — Data preparation, tokenization, and distributed training for base models.
+- **Mid-training** — Continued pre-training to adapt base models to target domains and capabilities.
+- **Post-training** — Supervised fine-tuning (SFT), preference optimization (DPO), and reinforcement learning (PPO and GRPO).
+
+## Agent Engineering
+
+- **Agent workflows and multi-agent orchestration** — Task decomposition, routing, and handoffs between agents.
+- **Retrieval and memory** — RAG, context engineering, and persistent memory across sessions.
+- **Tool integration** — Connecting agents to tools and data sources through the Model Context Protocol (MCP).
+
+## Software Engineering
+
+- **Python** is my primary language for model training, agent development, data pipelines, and developer tooling.
+- **Java** is my secondary language for backend development.
+
+## Open Source
+
+- [MFS](https://github.com/zilliztech/mfs) — A file-like interface for searching and navigating agent context across code, docs, and data.
+- [MemSearch](https://github.com/zilliztech/memsearch) — Searchable Markdown memory for AI agents.
+
 <div>
 <a href="https://ghfind.com/u/codytonn?ref=badge">
   <picture>
@@ -24,3 +36,5 @@
   </picture>
 </a>
 </div>
+
+Outside of work, I enjoy War Thunder and flying FPV drones.
