@@ -19,12 +19,9 @@ I train and fine-tune large language models across the full training lifecycle, 
 
 ## LLM Engineering
 
-- **Model architecture** — Familiar with DeepSeek-V3’s Multi-head Latent Attention (MLA) and expert routing, Qwen3’s dense and mixture-of-experts (MoE) variants, and LFM2’s hybrid of gated short convolutions and grouped-query attention (GQA). I compare these designs through their KV-cache footprint, expert communication, and prefill and decoding costs.
-- **Pre-training** — Build causal language modeling pipelines around corpus filtering and deduplication, tokenizer and data-mixture choices, sequence packing, and distributed training. Track validation loss, tokens per second, and memory use to distinguish data, optimization, and systems bottlenecks.
-- **Mid-training** — Continue training from a base checkpoint with targeted domain data mixed with general data. Compare against the base checkpoint on both domain and general evaluations to measure adaptation and regressions.
-- **Post-training** — Prepare instruction data for SFT, chosen/rejected response pairs for DPO, and reward functions for PPO or GRPO. Evaluate checkpoints on held-out tasks and check reward gains against actual task quality.
+I train and fine-tune language models from pre-training through mid-training and post-training. I like getting into the architecture: how DeepSeek compresses its KV cache with MLA, how Qwen’s dense and MoE variants differ, and why Liquid’s LFM2 mixes short convolutions with attention.
 
-I’ve studied all the books on [Sebastian Raschka’s books page](https://sebastianraschka.com/books/), including his from-scratch work on language models and model reasoning.
+I’ve worked through all of [Sebastian Raschka’s books](https://sebastianraschka.com/books/) from cover to cover.
 
 ## Agent Engineering
 
