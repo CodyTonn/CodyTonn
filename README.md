@@ -4,6 +4,8 @@ I train and fine-tune large language models across the full training lifecycle, 
 
 <p>
   <a href="https://huggingface.co/CodyTonn"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="26" height="24" align="middle" alt="🤗" />&nbsp; <strong>Hugging Face</strong> · @CodyTonn</a>
+  &ensp;·&ensp;
+  <a href="https://github.com/CodyTonn/CodyTonn/issues"><img src="https://github.githubassets.com/images/icons/emoji/unicode/1f4ac.png" width="24" height="24" align="middle" alt="💬" />&nbsp; <strong>Ask for me</strong></a>
 </p>
 
 ## LLM Training & Fine-tuning
