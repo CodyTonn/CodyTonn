@@ -10,8 +10,8 @@
 </div>
 <div align="left">
     <p>🔭 I’m currently working on <b>production-grade LLM Agent systems &amp; distributed LLM fine-tuning</b></p>
-    <p>🌱 I’m currently learning <b>RL fine-tuning (GRPO / DPO / PPO) &amp; Deep Agent architecture</b></p>
-    <p>💬 Ask me about <b>Java, Python, Golang, LangGraph, MCP, RAG, LLM Fine-tuning</b> or anything
+    <p>🌱 I’m currently learning <b>Supervised Finetuning</b> & <b>RL</b>, I'm know this <b>(GRPO / DPO / PPO)</b> &amp; <b>Deep Agent architecture</b></p>
+    <p>💬 Ask me about <b>MFS\Memsearch\RAG\LLM Finetuning</b> or anything
         <a href="https://github.com/code2tan/code2tan/issues">here</a>
     </p>
     <p>⚡ Fun fact <b>Game like 《War Thunder》or Drone FPV</b></p>
@@ -24,26 +24,3 @@
   </picture>
 </a>
 </div>
-<hr />
-<!-- <h2>⚒️ Technology Stack</h2>
-<div align="center" style="font-size: 24;">
-    <picture>
-        <source media="(prefers-color-scheme: dark)"
-            srcset="https://skillicons.dev/icons?i=python,java,go,c,js,ts,mysql,redis,spring,react,rabbitmq,git,figma,linux" />
-        <source media="(prefers-color-scheme: light)"
-            srcset="https://skillicons.dev/icons?i=python,java,go,c,js,ts,mysql,redis,spring,react,rabbitmq,git,figma,linux&theme=light" />
-        <img alt="technology-stack" src="">
-    </picture>
-</div>
-<hr /> 
-<h2>⚡ Stats</h2>
-<br>
-<p align="center">
-    <picture>
-        <source media="(prefers-color-scheme: dark)"
-            srcset="https://raw.githubusercontent.com/code2tan/code2tan/github-breakout/images/breakout-dark.svg" />
-        <source media="(prefers-color-scheme: light)"
-            srcset="https://raw.githubusercontent.com/code2tan/code2tan/github-breakout/images/breakout-light.svg" />
-        <img alt="github breakout game" src="" width="800"/>
-    </picture>
-</p>-->
