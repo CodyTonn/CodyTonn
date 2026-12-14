@@ -14,7 +14,7 @@ I train and fine-tune large language models across the full training lifecycle, 
 <p>
   <a href="https://huggingface.co/CodyTonn"><img src="./assets/hugging-face.svg" width="194" height="56" align="middle" alt="Hugging Face · @CodyTonn" /></a>
   &ensp;
-  <a href="https://github.com/CodyTonn/CodyTonn/issues"><img src="./assets/ask-for-me.svg" width="166" height="56" align="middle" alt="Ask for me · GitHub Issues" /></a>
+  <a href="https://github.com/CodyTonn/CodyTonn/issues"><img src="./assets/ask-for-me.svg" width="194" height="56" align="middle" alt="Ask for me · GitHub Issues" /></a>
 </p>
 
 ## LLM Engineering
@@ -47,8 +47,8 @@ I train and fine-tune large language models across the full training lifecycle, 
 ## Open Source
 
 <p>
-  <a href="https://github.com/zilliztech/mfs"><img src="./assets/mfs.svg" width="440" alt="MFS — Multi-source File-like Search for browsing and searching agent context across code, docs, and data" /></a>
-  <a href="https://github.com/zilliztech/memsearch"><img src="./assets/memsearch.svg" width="440" alt="MemSearch — Searchable memory for AI agents, backed by Markdown and Milvus" /></a>
+  <a href="https://github.com/zilliztech/mfs"><img src="./assets/mfs.svg" width="400" alt="MFS — Multi-source File-like Search for browsing and searching agent context across code, docs, and data" /></a>&ensp;
+  <a href="https://github.com/zilliztech/memsearch"><img src="./assets/memsearch.svg" width="400" alt="MemSearch — Searchable memory for AI agents, backed by Markdown and Milvus" /></a>
 </p>
 
 Outside of work, I enjoy War Thunder and flying FPV drones.
