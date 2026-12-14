@@ -10,7 +10,7 @@ I train and fine-tune large language models across the full training lifecycle, 
   </picture>
 </a>
 </div>
-
+</br>
 <p>
   <a href="https://huggingface.co/CodyTonn"><img src="./assets/hugging-face.svg" width="194" height="56" align="middle" alt="Hugging Face · @CodyTonn" /></a>
   &ensp;
