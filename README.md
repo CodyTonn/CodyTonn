@@ -4,21 +4,23 @@
 
 I train and fine-tune large language models across the full training lifecycle, and build agents that can retrieve context, use tools, remember prior work, and coordinate across tasks.
 
-<div>
-<a href="https://ghfind.com/u/codytonn?ref=badge">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/codytonn?theme=dark&lang=zh" />
-    <img src="https://ghfind.com/api/card/mini/codytonn?theme=light&lang=zh" alt="GitHub Roast 评分卡" width="440" />
-  </picture>
-</a>
-</div>
-
-</br>
-<p>
-  <a href="https://huggingface.co/CodyTonn"><img src="./assets/hugging-face.svg" width="194" height="56" align="middle" alt="Hugging Face · @CodyTonn" /></a>
-  &ensp;
-  <a href="https://github.com/CodyTonn/CodyTonn/issues"><img src="./assets/ask-for-me.svg" width="194" height="56" align="middle" alt="Ask for me · GitHub Issues" /></a>
-</p>
+<table>
+  <tr>
+    <td valign="middle">
+      <a href="https://ghfind.com/u/codytonn?ref=badge">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/codytonn?theme=dark&lang=zh" />
+          <img src="https://ghfind.com/api/card/mini/codytonn?theme=light&lang=zh" alt="GitHub Roast 评分卡" width="440" />
+        </picture>
+      </a>
+    </td>
+    <td align="left" valign="middle">
+      <a href="https://huggingface.co/CodyTonn"><img src="./assets/hugging-face.svg" width="194" height="56" align="middle" alt="Hugging Face · @CodyTonn" /></a>
+      <br /><br />
+      <a href="https://github.com/CodyTonn/CodyTonn/issues"><img src="./assets/ask-for-me.svg" width="194" height="56" align="middle" alt="Ask for me · GitHub Issues" /></a>
+    </td>
+  </tr>
+</table>
 
 ## LLM Engineering
 
