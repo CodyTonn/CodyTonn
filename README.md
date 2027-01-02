@@ -1,5 +1,7 @@
 # AI Engineer
 
+![](./neural-3d.webp)
+
 I train and fine-tune large language models across the full training lifecycle, and build agents that can retrieve context, use tools, remember prior work, and coordinate across tasks.
 
 <div>
@@ -10,6 +12,7 @@ I train and fine-tune large language models across the full training lifecycle, 
   </picture>
 </a>
 </div>
+
 </br>
 <p>
   <a href="https://huggingface.co/CodyTonn"><img src="./assets/hugging-face.svg" width="194" height="56" align="middle" alt="Hugging Face · @CodyTonn" /></a>
